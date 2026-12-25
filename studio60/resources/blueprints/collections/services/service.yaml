@@ -1,0 +1,72 @@
+title: service
+tabs:
+  main:
+    display: Main
+    sections:
+      -
+        fields:
+          -
+            handle: title
+            field:
+              type: text
+              required: true
+              validate:
+                - required
+              display: titre
+          -
+            handle: content
+            field:
+              type: markdown
+              display: Content
+              localizable: true
+              escape_markup: true
+          -
+            handle: author
+            field:
+              type: users
+              display: Author
+              default: current
+              localizable: true
+              max_items: 1
+          -
+            handle: template
+            field:
+              type: template
+              display: Template
+              localizable: true
+          -
+            handle: description
+            field:
+              type: textarea
+              display: Description
+          -
+            handle: icon
+            field:
+              type: text
+              display: Icon
+          -
+            handle: number
+            field:
+              type: text
+              display: Number
+          -
+            handle: title_fr
+            field:
+              type: text
+              display: 'Title FR'
+          -
+            handle: description_fr
+            field:
+              type: textarea
+              display: 'Description FR'
+  sidebar:
+    display: Sidebar
+    sections:
+      -
+        fields:
+          -
+            handle: slug
+            field:
+              type: slug
+              localizable: true
+              validate: 'max:200'

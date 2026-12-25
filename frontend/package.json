@@ -1,0 +1,27 @@
+{
+  "name": "studio60",
+  "version": "1.0.0",
+  "private": true,
+  "description": "studio60",
+  "author": "Nour",
+  "keywords": [
+    "gatsby"
+  ],
+  "scripts": {
+    "develop": "gatsby develop",
+    "start": "gatsby develop",
+    "build": "gatsby build",
+    "serve": "gatsby serve",
+    "clean": "gatsby clean"
+  },
+  "dependencies": {
+    "gatsby": "^5.14.6",
+    "gatsby-plugin-image": "^3.16.1",
+    "gatsby-plugin-sharp": "^5.16.1",
+    "gatsby-plugin-sitemap": "^6.16.1",
+    "gatsby-source-filesystem": "^5.16.1",
+    "gatsby-transformer-sharp": "^5.16.1",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  }
+}
